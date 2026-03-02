@@ -1,0 +1,59 @@
+# Project: [Project Name]
+
+## Project Overview
+[Description of what you're building - replace this with your project description]
+
+## Tech Stack
+[List the technologies you're using - e.g., React, TypeScript, Tailwind CSS, Node.js, etc.]
+
+## Skills to Apply
+[Reference the relevant skills from the .skills directory - uncomment and customize the ones you need]
+
+### Framework Skills
+<!-- - .skills/frameworks/react-tailwind.md -->
+<!-- - .skills/frameworks/nextjs.md -->
+<!-- - .skills/frameworks/vue-tailwind.md -->
+
+### Pattern Skills
+<!-- - .skills/patterns/modals.md -->
+<!-- - .skills/patterns/forms.md -->
+<!-- - .skills/patterns/navigation.md -->
+
+### Coding Standards
+<!-- - .skills/coding-standards/typescript.md -->
+<!-- - .skills/coding-standards/error-handling.md -->
+<!-- - .skills/coding-standards/testing.md -->
+
+### Project Type
+<!-- - .skills/project-types/web-app.md -->
+<!-- - .skills/project-types/api-service.md -->
+<!-- - .skills/project-types/library.md -->
+
+## Project-Specific Guidelines
+[Add any project-specific requirements, conventions, or constraints here]
+
+### Code Style
+[Any specific coding style preferences beyond the general standards]
+
+### Architecture
+[Describe the overall architecture approach]
+
+### Performance Requirements
+[Any specific performance requirements or constraints]
+
+### Accessibility Requirements
+[Accessibility standards to follow]
+
+## Current State
+[Describe the current state of the project - what's already built, what needs to be added]
+
+## Immediate Goals
+[List the specific goals for this development session]
+
+## Long-term Vision
+[Describe where this project is headed]
+
+---
+
+**Instructions for AI Assistant:**
+Use this project context along with the referenced skills to understand the project requirements and maintain consistency with established patterns and standards. Always refer to the skills documentation when implementing features or making architectural decisions.
